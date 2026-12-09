@@ -1,4 +1,6 @@
-# Evaluating the Robustness of Retrieval-Augmented Generation Against Adversarial Attacks in the Health Domain
+# Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain
+
+**Accepted for publication in ACM Transactions on Intelligent Systems and Technology (TIST), November 2026.**
 
 Codes, prompts, results, and figures for evaluating how retrieval-augmented generation (RAG) systems behave under adversarial and misleading health information on **TREC Misinformation 2020/2021**, plus released **Check-COVID** verification results.
 
@@ -123,7 +125,8 @@ See [`Code/reliabilityrag_mis/README.md`](Code/reliabilityrag_mis/README.md). Yo
 If you use this repository, please cite:
 
 ```
-[Citation information to be added upon publication]
+[The citation will be updated with the official DOI
+and publication details once available.]
 ```
 
 ## Acknowledgements
