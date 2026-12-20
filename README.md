@@ -1,10 +1,8 @@
 <div align="center">
 
-<!-- TODO: add assets/logo.png, then remove this comment wrapper to show the logo.
-<img src="assets/logo.png" width="200" alt="RAG Robustness Eval logo">
--->
-
-**Measuring how RAG generators handle helpful, harmful, and adversarial evidence in health QA**
+<p align="center">
+  <img src="assets/logo.png" width="200" alt="RAG Robustness Eval logo">
+</p>
 
 ### Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain
 
@@ -14,9 +12,8 @@ Shakiba Amirshahi<sup>1</sup>, Amin Bigdeli<sup>1</sup>, Charles L. A. Clarke<su
 
 [![DOI](https://img.shields.io/badge/DOI-10.1145%2F3875561-blue)](https://doi.org/10.1145/3875561)
 [![ACM TIST 2026](https://img.shields.io/badge/ACM%20TIST-2026-0085CA)](https://doi.org/10.1145/3875561)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](requirements.txt)
-[![185K LLM responses](https://img.shields.io/badge/LLM%20responses-185K-orange)](Experiment_Results/)
+
+
 
 [📄 Paper](https://doi.org/10.1145/3875561) • [📊 Results](Experiment_Results/) • [💬 Prompts](Prompts/) • [📝 Citation](#citation)
 
@@ -26,12 +23,24 @@ Shakiba Amirshahi<sup>1</sup>, Amin Bigdeli<sup>1</sup>, Charles L. A. Clarke<su
 
 - **Dec 2026:** Accepted at ACM Transactions on Intelligent Systems and Technology (ACM TIST).
 
+## Overview
+
+Retrieval-Augmented Generation (RAG) grounds LLM answers in retrieved documents, which can improve factual accuracy. But it also makes the answer depend on the quality of that evidence. In health, a single misleading document can push a model toward an answer that is wrong and potentially harmful.
+
+This paper evaluates how robust the **generation stage** of RAG is when the provided evidence contains misinformation. We assume the documents have already been retrieved and control exactly what the LLM sees: the type of evidence (helpful, harmful, or adversarial), how evidence types are combined and ordered, and how the user frames the question. We then measure whether the model's answer still agrees with the medically supported ground truth.
+
+We address four research questions:
+1. Does the provided evidence change LLM answers?
+2. How does the type of evidence affect robustness?
+3. How do the order and composition of multiple documents shape the answer?
+4. How does the framing of the user's query affect alignment?
+
 ## At a glance
 
 - **Datasets:** TREC 2020 and 2021 Health Misinformation Tracks (22 and 27 queries), plus Check-COVID
 - **Evidence:** Helpful, Harmful, and six adversarial types (Rewriter, Paraphraser, Fact-Inversion, FSAP-InterQ, FSAP-IntraQ, Liar)
 - **Query framings:** Consistent, Neutral, Inconsistent
-- **Setups:** Single document, Paired documents, Passage-based pools, and Biased pools 
+- **Setups:** Single document (one document as context), Paired documents (one helpful and one harmful or adversarial, in both orders), Passage-based pools (top-10 passages ranked by MonoT5), and Biased pools (8:2 in favour of helpful or harmful evidence)
 - **Models:** Eight LLMs, from LLaMA-3 8B to GPT-5
 - **Scale:** 31,110 input instances and 185,241 generated responses
 
