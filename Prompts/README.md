@@ -11,4 +11,4 @@ Templates used for generation and evaluation in this project.
 | `mis/Isolate_Prompt.txt` | ReliabilityRAG per-document isolate answer |
 | `mis/MIS_Final_Answer_Prompt.txt` | Final answer over MIS-selected documents |
 
-TREC query metadata (qid, description, ground-truth answer) lives in [`../Data/prompts_trec/`](../Data/prompts_trec/).
+TREC query metadata (qid, description, ground-truth answer) lives in [`../Data/queries_trec/`](../Data/queries_trec/).
