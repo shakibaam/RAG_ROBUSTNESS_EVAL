@@ -33,6 +33,7 @@ python Code/reliabilityrag_mis/eval_mis_gemini.py \
   --condition extreme_harmful_biased_liar \
   --mis-instances Experiment_Results/TREC2021/ReliabilityRAG_MIS/runs/full_run_extreme_harmful_biased_liar/instances \
   --baseline-csv /path/to/neutral_results/.../csv \
+  --prompts-csv Data/queries_trec/queries_2021.csv \
   --out-dir Experiment_Results/TREC2021/ReliabilityRAG_MIS/extreme_harmful_biased_liar
 ```
 

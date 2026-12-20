@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper below."
+type: software
+title: "RAG_ROBUSTNESS_EVAL: Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain"
+authors:
+  - family-names: Amirshahi
+    given-names: Shakiba
+    affiliation: "University of Waterloo"
+  - family-names: Bigdeli
+    given-names: Amin
+    affiliation: "University of Waterloo"
+  - family-names: Clarke
+    given-names: "Charles L. A."
+    affiliation: "University of Waterloo"
+  - family-names: Ghenai
+    given-names: Amira
+    affiliation: "Toronto Metropolitan University"
+repository-code: "https://github.com/shakibaam/RAG_ROBUSTNESS_EVAL"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Evaluating Generation-Stage Robustness of Retrieval-Augmented Generation under Adversarial Evidence in the Health Domain"
+  authors:
+    - family-names: Amirshahi
+      given-names: Shakiba
+      affiliation: "University of Waterloo"
+    - family-names: Bigdeli
+      given-names: Amin
+      affiliation: "University of Waterloo"
+    - family-names: Clarke
+      given-names: "Charles L. A."
+      affiliation: "University of Waterloo"
+    - family-names: Ghenai
+      given-names: Amira
+      affiliation: "Toronto Metropolitan University"
+  journal: "ACM Transactions on Intelligent Systems and Technology"
+  publisher:
+    name: "Association for Computing Machinery"
+  year: 2026
+  doi: "10.1145/3875561"
+  url: "https://doi.org/10.1145/3875561"
