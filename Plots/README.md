@@ -4,7 +4,7 @@ Released figures only (no plot-generation code in this repo).
 
 ## Judges
 
-- `gemini2.5flash/` — Gemini 2.5 Flash stance labels
+- `gemini2.5flash/` — Gemini 2.5 Flash stance labels (includes the GPT-4.1 pools shown in paper Figure 3)
 - `gemini2.0flash/` — Gemini 2.0 Flash stance labels (GPT-4.1 pools, GPT-4.1 and GPT-5 paired, all Single-Document)
 - `gpt4omini/` — GPT-4o-mini stance labels
 
